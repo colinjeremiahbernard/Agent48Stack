@@ -1,0 +1,2 @@
+{"receipt_id": "REM-6DA6B4FD", "bundle_id": "PRF-TEST0001", "dispatched_at": "2026-11-26T17:37:59.610664+00:00", "action_type": "rollback_config", "target": "payments-api", "title": "Rollback DEP-4811", "payload": {"target_version": "v2.14.7"}}
+{"receipt_id": "REM-832A30F1", "bundle_id": "PRF-TEST0001", "dispatched_at": "2026-11-26T17:55:53.328559+00:00", "action_type": "rollback_config", "target": "payments-api", "title": "Rollback DEP-4811", "payload": {"target_version": "v2.14.7"}}

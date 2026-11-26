@@ -1,0 +1,42 @@
+[
+  {
+    "deploy_id": "DEP-4810",
+    "service": "pricing-worker",
+    "version": "v1.9.2",
+    "deployed_at": "2026-11-26T10:50:00+00:00",
+    "author": "ci-bot",
+    "change_summary": "Enable live promo_redemptions audit join on every checkout calculation",
+    "risk_tags": [
+      "database",
+      "promo_code",
+      "latency"
+    ]
+  },
+  {
+    "deploy_id": "DEP-4811",
+    "service": "payments-api",
+    "version": "v2.14.8",
+    "deployed_at": "2026-11-26T12:48:00+00:00",
+    "author": "release-automation",
+    "change_summary": "Rotate EU Apple Pay merchant session secret & strict token TTL validation",
+    "risk_tags": [
+      "EU",
+      "apple_pay",
+      "auth_token"
+    ]
+  },
+  {
+    "deploy_id": "DEP-4812",
+    "service": "webhook-dispatcher",
+    "version": "v3.4.1",
+    "deployed_at": "2026-11-26T14:52:00+00:00",
+    "author": "platform-ops",
+    "change_summary": "Lower APAC enterprise concurrency cap from 50 to 4 req/s per tenant",
+    "risk_tags": [
+      "APAC",
+      "enterprise",
+      "webhooks",
+      "rate_limit"
+    ]
+  }
+]
